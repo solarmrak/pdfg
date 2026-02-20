@@ -1,3 +1,10 @@
-name =  input("What`s your name or nickname?")
-color = input("What`s your favorite color?")
-print("Your name:",name,"Your favorite color:",color )
+pr = input("Введи прикметник: ")
+im = input("Введи ім'я: ")
+mi = input("Введи назву міста: ")
+prof = input("Введи професію: ")
+pred = input("Введи будь-який предмет: ")
+
+print(f"Одного разу {im} був дуже {pr}.")
+print(f"Він мріяв стати {prof} у місті {mi}.")
+print(f"Одного дня він знайшов чарівний {pred},")
+print("який допоміг йому здійснити мрію.")
